@@ -1,6 +1,6 @@
 ---
 name: sigmaos-darktable-maintenance
-description: Maintain SigmaOS-darktable (sigmaos): darktable photo workflow launcher.
+description: "Maintain SigmaOS-darktable (sigmaos): darktable photo workflow launcher."
 ---
 
 # SigmaOS-darktable Maintenance & Parity Skill
