@@ -7,6 +7,17 @@
 - **Tests:** `tests/` present
 - **Provides:** `darktable_launcher`
 
+## CLI
+
+```
+sigmaos-darktable — SigmaOS darktable photo workflow launcher
+
+Usage: sigmaos-darktable [app-args...]
+
+Candidates (first available wins): darktable
+Set SIGMAOS_DARKTABLE_APPS="app1:app2" to override.
+```
+
 ## Next milestone
 
 desktop integration
