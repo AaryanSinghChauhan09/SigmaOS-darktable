@@ -4,7 +4,7 @@ darktable photo workflow launcher.
 
 ## Overview
 
-`SigmaOS-darktable` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-darktable` — darktable photo workflow launcher. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
