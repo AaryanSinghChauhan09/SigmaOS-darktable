@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  darktable_launcher
+- Provides:  `darktable_launcher`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
